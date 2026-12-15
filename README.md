@@ -79,6 +79,12 @@ between their final values give three vertices and precisely the three
 edges of a triangle. In higher dimensions `y` itself depends on a
 boundary. The work is to carry those dependencies through the same step.
 
+The decomposition into a vertex and a “displayed” tail is also central
+to Kolomatskaia and Shulman’s approach in [*Displayed type theory and
+semi-simplicial types*][ks].
+
+[ks]: https://doi.org/10.1017/S096012952510025X
+
 ### Reading the construction
 
 1. [Lines.agda](Lines.agda) packages local types as `𝒞`. `Good B` tests
